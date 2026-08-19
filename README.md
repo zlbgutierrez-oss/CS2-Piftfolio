@@ -6,4 +6,4 @@ This is a Piftfolio for Computer Science 2
 *This is a Piftfolio for Computer Science 2*
 ~~This is a Piftfolio for Computer Science 2~~
 here is the link for my hello world file
-[hello.py](./q1/hello.py)
+[hello.py](q1/hello.py)
